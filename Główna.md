@@ -1,1 +1,1 @@
-### ## # Witaj na wiki Spolszczenie-AoE-2-DE
+### Witaj na wiki Spolszczenie-AoE-2-DE
